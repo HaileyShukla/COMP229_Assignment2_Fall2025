@@ -1,0 +1,35 @@
+<%- include('partials/head') %>
+<%- include('partials/nav') %>
+<%- include('partials/flash', { submitted }) %>
+
+<div class="container py-5">
+  <section class="hero mb-5">
+    <div class="hero-content text-center container">
+      <h1 class="display-4 fw-bold mb-3">Welcome!</h1>
+      <p class="lead mb-4">I’m a Toronto-based developer who enjoys turning ideas into clean, reliable web apps.
+                I work mostly with <strong>React</strong> on the front end and I’m comfortable across the
+                stack aka APIs, databases, and the details that make products feel fast and accessible.</p>
+      <p class="fst-italic mb-4">Mission: <span class="fw-semibold">Craft accessible, performant apps that solve real problems.</span></p>
+      <a class="btn btn-brand btn-lg" href="/about">Learn more about me</a>
+    </div>
+  </section>
+
+  <section class="row g-4">
+    <div class="col-md-6">
+      <div class="section-card">
+        <h2 class="h4 mb-2">Featured Projects</h2>
+        <p class="text-muted mb-3">A snapshot of things I’ve built recently.</p>
+        <a class="btn btn-outline-primary" href="/projects">View Projects</a>
+      </div>
+    </div>
+    <div class="col-md-6">
+      <div class="section-card">
+        <h2 class="h4 mb-2">Services</h2>
+        <p class="text-muted mb-3">Express/Node, EJS/Bootstrap, and API integrations.</p>
+        <a class="btn btn-outline-primary" href="/services">What I offer</a>
+      </div>
+    </div>
+  </section>
+</div>
+
+<%- include('partials/footer') %>
